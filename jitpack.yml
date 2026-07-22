@@ -1,0 +1,5 @@
+jdk:
+  - openjdk17
+
+install:
+  - mvn -B -q -DskipTests -Dcheckstyle.skip=true -Djacoco.skip=true -Dgpg.skip=true install

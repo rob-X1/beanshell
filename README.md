@@ -3,6 +3,7 @@
 [![Build workflow](https://github.com/beanshell/beanshell/actions/workflows/maven.yml/badge.svg?branch=master)](https://github.com/beanshell/beanshell/actions/workflows/maven.yml) [![codecov](https://codecov.io/gh/beanshell/beanshell/branch/master/graph/badge.svg)](https://codecov.io/gh/beanshell/beanshell)
 [![coverity](https://scan.coverity.com/projects/16379/badge.svg)](https://scan.coverity.com/projects/beanshell-beanshell)
 [![Known Vulnerabilities](https://snyk.io/test/github/beanshell/beanshell/badge.svg)](https://snyk.io/test/github/beanshell/beanshell)
+[![JitPack](https://jitpack.io/v/beanshell/beanshell.svg)](https://jitpack.io/#beanshell/beanshell)
 
 The **official** and **active** project home for BeanShell.
 
@@ -62,6 +63,29 @@ Beanshell 3.0.0 currently only has a SNAPSHOT release published to [Sonatype](ht
        </dependency>
     </dependencies>
 ```
+
+### JitPack
+
+If the Sonatype snapshot repository above is unavailable, you can build directly from any commit, branch, or tag of this repository using [JitPack](https://jitpack.io/#beanshell/beanshell). Add the JitPack repository and depend on `com.github.beanshell:beanshell`:
+
+```xml
+    <repositories>
+       <repository>
+         <id>jitpack.io</id>
+         <url>https://jitpack.io</url>
+       </repository>
+    </repositories>
+
+    <dependencies>
+       <dependency>
+         <groupId>com.github.beanshell</groupId>
+         <artifactId>beanshell</artifactId>
+         <version>master-SNAPSHOT</version>
+       </dependency>
+    </dependencies>
+```
+
+Replace `master-SNAPSHOT` with a specific commit hash, tag, or `branch~name` if you want a pinned, reproducible build. The first request for a given version triggers a build on JitPack's servers, so it can take a minute or two the first time.
 
 ### JAR binary
 
