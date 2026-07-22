@@ -78,7 +78,7 @@ If the Sonatype snapshot repository above is unavailable, you can build directly
 
     <dependencies>
        <dependency>
-         <groupId>com.github.beanshell</groupId>
+         <groupId>com.github.rob-X1</groupId>
          <artifactId>beanshell</artifactId>
          <version>master-SNAPSHOT</version>
        </dependency>
